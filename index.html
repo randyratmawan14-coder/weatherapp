@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <style>
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: Poppins, sans-serif; 
+}
+
+body {
+    height: 100vh;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:#222;
+}
+
+.wrapper {
+    width: 350px;
+    text-align: center;
+    backdrop-filter: blur(5px);
+}
+
+.wrapper h2 {
+    margin-bottom: 15px;
+}
+
+form {
+    display: flex; 
+    gap: 10px; 
+    margin-bottom: 20px; 
+}
+
+input { 
+    flex:1; 
+    padding:10px; 
+    border-radius:8px; 
+    border:none; 
+}
+button {
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    background:#00aaff;color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.card {
+    background: rgba(255,255,255,0.1);
+    padding:20px;
+    border-radius:12px;
+}
+
+.card img { width:90px; }
+.error { color:rgb(255,120,120); font-weight:bold; }
+
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <h2>Weather App</h2>
+
+        <form id="search">
+            <input id="city" type="text" placeholder="Enter city..." required>
+            <button type="submit">Search</button>
+        </form>
+
+        <div id="app"></div>
+
+    </div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
